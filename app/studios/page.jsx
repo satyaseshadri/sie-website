@@ -3,7 +3,7 @@ import { PageHero, Section } from '../../components/Section';
 
 export const metadata = {
   title: 'Venture Studios',
-  description: 'SIE Venture Studios — Studio AI and Studio Sustainability, soon to be launched at IIT Madras.',
+  description: 'SIE Venture Studios — AI Studio and Sustainability Studio, soon to be launched at IIT Madras.',
 };
 
 const STUDIOS = [
@@ -15,7 +15,7 @@ const STUDIOS = [
     detailsExternal: true,
   },
   {
-    name: 'Studio Sustainability',
+    name: 'Sustainability Studio',
     desc: 'A venture studio for climate and sustainability ventures — clean energy, circular economy, decarbonisation and water — turning lab breakthroughs into scalable green businesses.',
     accent: 'border-t-brand-green',
     detailsHref: '/svaasa/',
