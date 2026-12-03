@@ -1,0 +1,47 @@
+[
+  {
+    "team": "SUAS IITM",
+    "win": "1st — Technical Design Report and Best Website, RoboNation SUAS 2026",
+    "note": "Completed 5 endurance laps (10 miles) and a mapping survey with autonomous takeoff and landing, and nearly 40 minutes of continuous flight. Earned $1,250 in performance prizes.",
+    "image": "/images/suas-iitm.webp",
+    "alt": "SUAS IITM with their aircraft at the competition",
+    "link": "https://suas-competition.org/2026/results"
+  },
+  {
+    "team": "Team AgniRath",
+    "win": "3rd internationally — Sasol Solar Challenge 2026 (1,192 km)",
+    "note": "Raced in South Africa across 8 days and recorded the highest distance by an Indian team on Day 5.",
+    "image": "/images/agnirath-sasol.jpg",
+    "alt": "AgniRath solar car Aagneya racing at the Sasol Solar Challenge",
+    "link": "https://ddnews.gov.in/en/iit-madras-team-secures-third-place-at-sasol-solar-challenge-in-south-africa/"
+  },
+  {
+    "team": "Avishkar Hyperloop",
+    "win": "Champions — Global Hyperloop Competition 2026",
+    "note": "CFI's Avishkar Hyperloop team won the championship at the Global Hyperloop Competition 2026.",
+    "image": "/images/avishkar.jpg",
+    "alt": "Avishkar Hyperloop with the championship trophy",
+    "link": "https://joyofgiving.alumni.iitm.ac.in/projects/cfi-student-projects/team-avishkar-hyperloop-2025"
+  },
+  {
+    "team": "Raftar Formula Racing",
+    "win": "2nd overall, Electric — Formula Bharat 2026",
+    "note": "Finished 2nd in the electric category at Formula Bharat 2026.",
+    "image": "/images/cfi-formula.jpg",
+    "alt": "Raftar Formula Racing team at Formula Bharat"
+  },
+  {
+    "team": "Team Anveshak",
+    "win": "3rd overall + RADO Mission Award — International Rover Challenge 2026",
+    "note": "Finished 2nd runner-up at the International Rover Challenge 2026 and took the RADO Mission Award.",
+    "image": "/images/anveshak.jpg",
+    "alt": "Team Anveshak with their Mars rover"
+  },
+  {
+    "team": "Team AgniRath",
+    "win": "First Indian team in 15 years to cover 600+ km — World Solar Challenge 2025",
+    "note": "Covered 600+ km at the World Solar Challenge in Australia — the first Indian team to do so in 15 years.",
+    "image": "/images/hyperloop.jpg",
+    "alt": "Team AgniRath at the World Solar Challenge finish line in Adelaide"
+  }
+]

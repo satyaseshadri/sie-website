@@ -2,6 +2,7 @@ import Link from 'next/link';
 import Image from '../../components/Img';
 import NirmaanLifecycle from '../../components/NirmaanLifecycle';
 import { PageHero, Section } from '../../components/Section';
+import cfiWins from '../../data/cfi-wins.json';
 
 export const metadata = {
   title: 'Ecosystem',
@@ -26,15 +27,6 @@ const NIRMAAN_STATS = [
   { v: '₹1,000 Cr+', l: 'Portfolio valuation' },
 ];
 
-const WINS = [
-  { team: 'SUAS IITM', win: '1st — Technical Design Report and Best Website, RoboNation SUAS 2026' },
-  { team: 'Team AgniRath', win: '3rd internationally — Sasol Solar Challenge 2026 (1,192 km)' },
-  { team: 'Avishkar Hyperloop', win: 'Champions — Global Hyperloop Competition 2026' },
-  { team: 'Raftar Formula Racing', win: '2nd overall, Electric — Formula Bharat 2026' },
-  { team: 'Team Anveshak', win: '3rd overall + RADO Mission Award — International Rover Challenge 2026' },
-  { team: 'Team AgniRath', win: 'First Indian team in 15 years to cover 600+ km — World Solar Challenge 2025' },
-];
-
 export default function Ecosystem() {
   return (
     <>
@@ -44,7 +36,7 @@ export default function Ecosystem() {
         lead="At IIT Madras, you can go from first prototype to funded company without leaving the campus. SIE connects every layer of that journey, based out of the Sudha & Shankar Innovation Hub — inaugurated by the Hon'ble Vice President of India in February 2023."
       />
 
-      <Section kicker="Stage 1 · Tinker" title="Centre for Innovation (CFI)">
+      <Section id="cfi" kicker="Stage 1 · Tinker" title="Centre for Innovation (CFI)">
         <div className="mt-6 grid gap-10 lg:grid-cols-3">
           <div className="space-y-4 text-lg leading-relaxed text-ink/80 lg:col-span-2">
             <p>
@@ -73,13 +65,14 @@ export default function Ecosystem() {
           </div>
         </div>
         <div className="mt-10 rounded-2xl border border-navy/10 bg-accent-pale/40 p-6">
-          <p className="kicker">Recent wins</p>
-          <p className="mt-2 text-sm text-ink/60">Latest CFI competition results from 2025–26.</p>
+          <p className="kicker">Awards and competitions</p>
+          <p className="mt-2 text-sm text-ink/60">Notes from CFI competition results in 2025–26.</p>
           <div className="mt-4 grid gap-4 md:grid-cols-2">
-            {WINS.map((w) => (
-              <div key={`${w.team}-${w.win}`} className="flex gap-3">
-                <span className="mt-1 text-accent">★</span>
-                <p className="text-sm leading-relaxed text-ink/80"><strong className="text-navy">{w.team}</strong> — {w.win}</p>
+            {cfiWins.map((w) => (
+              <div key={`${w.team}-${w.win}`} className="rounded-xl bg-white p-4">
+                <p className="text-sm font-semibold leading-relaxed text-navy"><span className="text-accent">★ </span>{w.team}</p>
+                <p className="mt-1 text-sm leading-relaxed text-navy">{w.win}</p>
+                {w.note && <p className="mt-2 text-sm leading-relaxed text-ink/70">{w.note}</p>}
               </div>
             ))}
           </div>

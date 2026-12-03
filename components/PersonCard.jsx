@@ -31,7 +31,7 @@ export default function PersonCard({ person }) {
       )}
       <div className="min-w-0 flex-1">
         <p className="font-display font-semibold leading-snug text-navy">{person.name}</p>
-        <p className="text-sm text-ink/60">{person.role}</p>
+        {person.role ? <p className="text-sm text-ink/60">{person.role}</p> : null}
         {person.email && (
           <a href={`mailto:${person.email}`} className="mt-1 block truncate text-xs text-brand-blue hover:underline">{person.email}</a>
         )}

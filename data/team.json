@@ -53,6 +53,13 @@
       "linkedin": "https://www.linkedin.com/in/usha-sriram-a293bb377"
     },
     {
+      "name": "Ms. Thalitha",
+      "role": "HR",
+      "email": "hr@sie.iitm.ac.in",
+      "photo": "/images/people/thalitha.jpg",
+      "linkedin": ""
+    },
+    {
       "name": "Mr. Sundarraj E.",
       "role": "IP Manager",
       "email": "ip-manager@sie.iitm.ac.in",
@@ -97,7 +104,7 @@
     },
     {
       "name": "Ms. Melcy ",
-      "role": "Senior Executive",
+      "role": "Finance Executive",
       "email": "financeexecutive@sie.iitm.ac.in",
       "photo": "/images/people/melcy.jpeg",
       "linkedin": ""
@@ -107,6 +114,20 @@
       "role": "Facility Manager",
       "email": "facility-manager@sie.iitm.ac.in",
       "photo": "/images/people/r-manikandan.jpg",
+      "linkedin": ""
+    },
+    {
+      "name": "Mr. Ramachandran",
+      "role": "Facility Supervisor",
+      "email": "facilitysupervisor1@sie.iitm.ac.in",
+      "photo": "/images/people/ramachandran.jpg",
+      "linkedin": ""
+    },
+    {
+      "name": "Mr. Elango",
+      "role": "Facility Supervisor",
+      "email": "facilitysupervisor2@sie.iitm.ac.in",
+      "photo": "",
       "linkedin": ""
     },
     {
@@ -144,6 +165,13 @@
       "email": "techsupport@sie.iitm.ac.in",
       "photo": "/images/people/jp.jpg",
       "linkedin": "https://www.linkedin.com/in/jaya-prakash-m-3125891b1"
+    },
+    {
+      "name": "Mr. Ragothaman",
+      "role": "Project Associate",
+      "email": "preincubation2@sie.iitm.ac.in",
+      "photo": "/images/people/ragothaman.jpg",
+      "linkedin": ""
     }
   ],
   "mentorGroups": [

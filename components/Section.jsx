@@ -1,6 +1,6 @@
-export function Section({ kicker, title, lead, children, className = '', dark = false }) {
+export function Section({ id, kicker, title, lead, children, className = '', dark = false }) {
   return (
-    <section className={`py-16 sm:py-20 ${dark ? 'bg-navy text-white' : ''} ${className}`}>
+    <section id={id} className={`py-16 sm:py-20 ${dark ? 'bg-navy text-white' : ''} ${className}`}>
       <div className="container-site">
         {(kicker || title) && (
           <div className="max-w-3xl">

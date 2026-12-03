@@ -28,13 +28,13 @@
       "Graduation from a recognised university"
       
     ],
-    "applicationsOpen": true,
+    "applicationsOpen": false,
     "deadline": {
-      "hasDeadline": true,
+      "hasDeadline": false,
       "date": null,
-      "label": "30th October 2026"
+      "label": "Closed"
     },
-    "cta": { "label": "Explore project areas", "href": "/programs/ms/#projects" }
+    "cta": { "label": "Explore project areas", "href": "" }
   },
   {
     "slug": "phd",

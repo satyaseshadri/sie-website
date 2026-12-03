@@ -1,9 +1,8 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import programs from '../../../data/programs.json';
-import projects from '../../../data/projects.json';
 import students from '../../../data/students.json';
-import { PageHero, Section, ACCENTS } from '../../../components/Section';
+import { PageHero, Section } from '../../../components/Section';
 
 export function generateStaticParams() {
   return programs.map((p) => ({ slug: p.slug }));
@@ -121,7 +120,7 @@ export default function ProgramPage({ params }) {
       {p.slug === 'ms' && (
         <Section kicker="Scholars building companies" title="Ventures launched from this programme" lead="MS(E) scholars whose research has already become a venture — several with external funding.">
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {students.filter((s) => s.startup).slice(0, 12).map((s) => (
+            {students.filter((s) => s.startup).slice(0, 15).map((s) => (
               <div key={s.roll} className={`card py-4 ${s.funded ? 'border-accent/40 bg-accent-pale/40' : ''}`}>
                 <div className="flex items-start justify-between gap-2">
                   <p className="font-display font-semibold leading-snug text-navy">{s.startup}</p>
@@ -141,22 +140,6 @@ export default function ProgramPage({ params }) {
         </Section>
       )}
 
-      {p.slug === 'ms' && (
-        <Section className="bg-accent-pale/50" kicker="From the January 2027 cycle" title="Project areas" lead="Faculty-Led Problem Statements for the January 2027 Admission Cycle .">
-          <div id="projects" className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {projects.map((pr) => (
-              <div key={pr.id} className="card py-5">
-                <div className="flex items-center justify-between">
-                  <p className="text-xs font-bold text-accent">{pr.id}</p>
-                  <span className={`tag ${ACCENTS.blue}`}>{pr.sector}</span>
-                </div>
-                <p className="mt-2 font-display font-semibold leading-snug text-navy">{pr.title}</p>
-                <p className="mt-2 text-sm leading-relaxed text-ink/65">{pr.desc}</p>
-              </div>
-            ))}
-          </div>
-        </Section>
-      )}
     </>
   );
 }

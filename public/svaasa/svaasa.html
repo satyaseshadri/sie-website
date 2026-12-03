@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SVAASA — IIT Madras | From Deep-Tech Innovation to Scalable Sustainable Ventures</title>
+<title>SVAASA — IIT Madras | From Deep-Tech Innovation to Scalable Sustainable Ventures to Unicorns in Sustainability</title>
 <meta name="description" content="SVAASA is a multidisciplinary sustainability innovation platform at IIT Madras connecting academia, industry, startups, government, investors and ecosystem partners.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -88,7 +88,8 @@ section{padding:88px 0}
 .trl-stage{position:relative;color:#fff}
 .trl-dot{width:12px;height:12px;border-radius:50%;background:var(--navy);border:2px solid var(--lime);margin-bottom:16px}
 .trl-range{font-size:.75rem;color:var(--lime);font-weight:700}
-.trl-stage h3{font-size:1.05rem;margin:6px 0}.trl-programme{font-size:.8rem;color:#cfe0f0}
+.trl-stage h3{font-size:1.05rem;margin:6px 0}.trl-programme{font-size:.8rem;color:#cfe0f0}.trl-programme a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}.trl-programme a:hover{color:var(--lime)}
+.trl .section-head{max-width:760px}
 /* functions — three pillar cards */
 .functions{padding:0 0 88px;margin-top:-40px}
 .functions .section-inner{max-width:1420px}
@@ -115,6 +116,35 @@ section{padding:88px 0}
 .pillar-feature{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:0 8px}
 .pillar-feature+.pillar-feature{border-left:1px solid rgba(0,0,0,.1)}
 .pillar-feature span{font-size:.78rem;font-weight:600;line-height:1.28}
+.model-body{display:flex;flex-direction:column;gap:28px;margin-top:28px}
+.verticals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0;padding:0;border-top:1px solid rgba(255,255,255,.28)}
+.verticals::before{content:'Verticals';grid-column:1 / -1;display:block;margin:0 0 8px;font:700 .75rem Arial,Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#fff}
+.verticals button{display:block;width:100%;background:none;border:0;border-top:3px solid transparent;border-radius:0;padding:14px 16px 12px;text-align:left;cursor:pointer;color:#fff;box-shadow:none}
+.verticals button b{display:block;margin:0 0 4px;font-family:Georgia,'Times New Roman',Times,serif;font-weight:600;font-size:1.05rem;color:#fff}
+.verticals button span{display:block;font:700 .95rem Arial,Helvetica,sans-serif;line-height:1.35;color:#fff}
+.verticals .v-accel{border-top-color:#F0B27A}
+.verticals .v-skill{border-top-color:#A8E0B0}
+.verticals .v-msme{border-top-color:#F2F6FA}
+.verticals .v-consult{border-top-color:#B7E6E0}
+.verticals button.is-on{background:rgba(8,22,40,.45)}
+.trl-rail[hidden],.vpanel[hidden]{display:none}
+#model .trl-rail{grid-template-columns:repeat(4,minmax(0,1fr));max-width:none}
+.vpanel{margin-top:0;padding:8px 0 0;background:none;border:0;box-shadow:none}
+.vpanel h3{font-family:Georgia,'Times New Roman',Times,serif;font-size:1.45rem;color:#fff;font-weight:400;margin:0 0 8px}
+.vpanel p{margin:0;max-width:640px;color:#fff;font-size:1rem;line-height:1.6}
+@media(max-width:800px){
+.model-body{gap:20px}
+.verticals{grid-template-columns:1fr;border-top:0}
+.verticals button{border-top:0;border-left:3px solid transparent;padding:12px 14px}
+.verticals button b{display:inline;margin:0 10px 0 0}
+.verticals button span{display:inline}
+.verticals .v-accel{border-left-color:#F0B27A}
+.verticals .v-skill{border-left-color:#A8E0B0}
+.verticals .v-msme{border-left-color:#F2F6FA}
+.verticals .v-consult{border-left-color:#B7E6E0}
+#model .trl-rail{grid-template-columns:1fr;gap:16px;padding-top:4px}
+#model .trl-track{display:none}
+}
 @media(max-width:1050px){.pillar-arrow{display:none}.functions-pillars{gap:18px}.pillar-card{flex:1 1 100%;max-width:720px;margin:0 auto}}
 /* focus wheel (shares ecosystem-wheel / eco-node) */
 .focus,.gallery-section,.partners-section{background:var(--bg)}
@@ -330,13 +360,9 @@ section{padding:64px 0}
 }
 .award-popup{position:fixed;inset:0;z-index:300;display:grid;place-items:center;padding:20px;background:rgba(12,32,54,.55)}
 .award-popup[hidden]{display:none}
-.award-popup-card{position:relative;width:min(520px,100%);background:#fff;border-radius:12px;padding:28px 28px 24px;box-shadow:0 18px 50px rgba(12,32,54,.25)}
-.award-popup-card h2{font-size:1.55rem;color:var(--navy);margin:6px 0 10px}
-.award-popup-logo{height:28px;width:auto;display:block;margin:2px 0 12px}
-.award-popup-card p{color:var(--mute);margin-bottom:8px}
-.award-popup-note{font-size:.85rem}
-.award-popup-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-.award-popup-close{position:absolute;top:10px;right:12px;border:0;background:none;font-size:1.6rem;line-height:1;color:var(--navy);cursor:pointer}
+.award-popup-card{position:relative;width:min(420px,92vw);background:transparent;border-radius:12px;padding:0;box-shadow:0 18px 50px rgba(12,32,54,.35);line-height:0}
+.award-popup-poster{display:block;width:100%;height:auto;max-height:86vh;object-fit:contain;border-radius:12px;background:#fff}
+.award-popup-close{position:absolute;top:8px;right:8px;width:32px;height:32px;border:0;border-radius:50%;background:#fff;font-size:1.4rem;line-height:1;color:var(--navy);cursor:pointer;box-shadow:0 2px 8px rgba(12,32,54,.25)}
 @media(max-width:380px){
 .brand{gap:6px}
 .brand-logo,.brand-iitm{height:40px}
@@ -345,6 +371,41 @@ section{padding:64px 0}
 @media(min-width:1201px){
 .header-inner{padding-left:clamp(16px,2.5vw,24px);padding-right:clamp(16px,2.5vw,24px)}
 .section-inner{padding-left:clamp(16px,3vw,24px);padding-right:clamp(16px,3vw,24px)}
+}
+/* navbar: phone, tablet, laptop, desktop */
+@media(max-width:1200px){
+.header-inner{padding:10px 16px;gap:10px}
+.header-partner-logos{display:none}
+.header-actions{margin-left:auto}
+.nav-toggle{display:block}
+.brand-logo,.brand-iitm{height:52px}
+.main-nav{position:absolute;top:100%;left:0;right:0;transform:none;flex:none;width:auto;max-height:0;overflow:hidden;background:#fff;box-shadow:none}
+.main-nav.open{max-height:min(80vh,560px);overflow-y:auto;box-shadow:0 8px 16px rgba(0,0,0,.12)}
+.main-nav ul{flex-direction:column;align-items:stretch;flex-wrap:nowrap;justify-content:flex-start;gap:0;padding:8px 20px 14px}
+.main-nav a{display:block;width:100%;padding:12px 0;font-size:1rem}
+}
+@media(max-width:768px){
+.header-inner{padding:8px 14px}
+.brand-logo,.brand-iitm{height:46px}
+}
+@media(max-width:480px){
+.header-inner{padding:8px 12px}
+.brand{gap:6px}
+.brand-logo,.brand-iitm{height:40px}
+}
+@media(min-width:1201px) and (max-width:1499px){
+.header-inner{gap:10px;padding-left:16px;padding-right:16px}
+.brand-logo,.brand-iitm,.partner-logo,.partner-logo-sos{height:52px}
+.partner-logo-sie{height:52px;max-width:148px}
+.header-partner-logos{gap:8px}
+.main-nav ul{gap:8px;flex-wrap:nowrap}
+.main-nav a{font-size:.76rem}
+}
+@media(min-width:1500px){
+.brand-logo,.brand-iitm,.partner-logo,.partner-logo-sos{height:64px}
+.partner-logo-sie{height:64px;max-width:200px}
+.main-nav ul{gap:14px}
+.main-nav a{font-size:.85rem}
 }
 </style>
 </head>
@@ -357,7 +418,7 @@ section{padding:64px 0}
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header" id="siteHeader"><div class="header-inner">
 <a href="#top" class="brand"><img src="/images/iitm-seal.png" alt="IIT Madras" class="brand-iitm"><img src="static/images/logo/svaasa.png" alt="SVAASA IIT Madras" class="brand-logo"></a>
-<nav class="main-nav" id="mainNav" aria-label="Primary"><ul><li><a href="#about" data-nav>About</a></li><li><a href="#model" data-nav>SVAASA Model</a></li><li><a href="#programmes" data-nav>Programmes</a></li><li><a href="#ecosystem" data-nav>Ecosystem</a></li><li><a href="#partners" data-nav>Partners</a></li><li><a href="#impact" data-nav>Impact</a></li><li><a href="#gallery" data-nav>Gallery</a></li><li><a href="static/files/nilamneer.pdf" target="_blank" rel="noopener noreferrer">Nilam Neer</a></li><li><a href="iwen/" target="_top">I-WEN Award</a></li><li><a href="#partner" data-nav>Partner With Us</a></li></ul></nav>
+<nav class="main-nav" id="mainNav" aria-label="Primary"><ul><li><a href="#about" data-nav>About</a></li><li><a href="#model" data-nav>SVAASA Model</a></li><li><a href="#ecosystem" data-nav>Ecosystem</a></li><li><a href="#partners" data-nav>Partners</a></li><li><a href="#impact" data-nav>Impact</a></li><li><a href="#gallery" data-nav>Gallery</a></li><li><a href="static/files/nilamneer.pdf" target="_blank" rel="noopener noreferrer">Nilam Neer</a></li><li><a href="iwen/" target="_top">I-WEN Award</a></li><li><a href="#partner" data-nav>Partner With Us</a></li></ul></nav>
 <div class="header-partner-logos"><img src="static/images/logo/logo_sos.png?v=5" alt="School of Sustainability, IIT Madras" class="partner-logo partner-logo-sos"><img src="static/images/logo/sie-logo.png" alt="SIE IIT Madras" class="partner-logo partner-logo-sie"></div>
 <div class="header-actions"><button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button></div>
 </div></header>
@@ -367,13 +428,13 @@ section{padding:64px 0}
 <section class="hero" aria-label="Introduction">
 <div class="hero-media" aria-hidden="true"><div class="hero-slide is-active" style="background-image:url('static/images/hero/hero-water-pollution.jpg')"></div><div class="hero-slide" style="background-image:url('static/images/hero/hero-city-smog.jpg')"></div><div class="hero-slide" style="background-image:url('static/images/hero/hero-smokestacks.jpg')"></div><div class="hero-slide" style="background-image:url('static/images/hero/hero-coastal-waste.jpg')"></div></div>
 <div class="hero-overlay" aria-hidden="true"></div>
-<div class="hero-content"><p class="hero-eyebrow"><span class="brand-tagline-seg-green">Sustainability Ventures</span><span class="brand-tagline-dash">—</span><span class="brand-tagline-seg-blue">Academia Alliance</span><span class="brand-tagline-dash">—</span><span class="brand-tagline-seg-cyan">Studio &amp; Accelerator</span></p><h1 class="hero-headline">From Deep-Tech Innovation to Scalable Sustainable Ventures</h1><p class="hero-sub">SVAASA is a multidisciplinary sustainability innovation platform at IIT Madras that connects academia, industry, startups, government, investors and ecosystem partners.</p><div class="hero-actions"><a href="#about" class="btn btn-primary">Explore SVAASA</a><a href="#partner" class="btn btn-ghost-light">Partner With Us</a></div></div>
+<div class="hero-content"><p class="hero-eyebrow"><span class="brand-tagline-seg-green">Sustainability Ventures</span><span class="brand-tagline-dash">—</span><span class="brand-tagline-seg-blue">Academia Alliance</span><span class="brand-tagline-dash">—</span><span class="brand-tagline-seg-cyan">Studio &amp; Accelerator</span></p><h1 class="hero-headline">From Deep-Tech Innovation to Scalable Sustainable Ventures to Unicorns in Sustainability</h1><p class="hero-sub">SVAASA is a multidisciplinary sustainability innovation platform at IIT Madras that connects academia, industry, startups, government, investors and ecosystem partners.</p><div class="hero-actions"><a href="#about" class="btn btn-primary">Explore SVAASA</a><a href="#partner" class="btn btn-ghost-light">Partner With Us</a></div></div>
 <div class="hero-flow" aria-hidden="true"><div class="hero-flow-inner" id="heroFlow"><span class="flow-node">Problem</span><span class="flow-line"></span><span class="flow-node">Innovation</span><span class="flow-line"></span><span class="flow-node">Prototype</span><span class="flow-line"></span><span class="flow-node">Pilot</span><span class="flow-line"></span><span class="flow-node">Scale</span><span class="flow-line"></span><span class="flow-node">Impact</span></div></div>
 </section>
 
 <section class="why" id="about"><div class="section-inner why-grid"><div class="why-heading reveal"><span class="eyebrow">Why SVAASA</span><h2>Bridging the gap between innovation and implementation.</h2></div><div class="why-copy reveal"><p class="lead">Sustainability challenges are complex. Developing a technology is only the beginning.</p><p>For an innovation to create meaningful impact, it must be technically validated, tested in real-world conditions, developed into a viable venture and connected to markets for scale. SVAASA addresses this journey through a continuous pathway — moving promising sustainability innovations beyond the laboratory, through prototyping, industrial validation, venture building and commercial deployment.</p><div class="why-path" role="list"><span role="listitem">Problem Discovery</span><span class="why-arrow" aria-hidden="true">→</span><span role="listitem">Ideation</span><span class="why-arrow" aria-hidden="true">→</span><span role="listitem">Concept Validation</span><span class="why-arrow" aria-hidden="true">→</span><span role="listitem">Prototype</span><span class="why-arrow" aria-hidden="true">→</span><span role="listitem">Pilot</span><span class="why-arrow" aria-hidden="true">→</span><span role="listitem">Scale &amp; Deployment</span></div></div></div></section>
 
-<section class="trl" id="model"><div class="section-inner"><div class="section-head"><span class="eyebrow eyebrow-light">The SVAASA Model</span><h2 class="head-light">One Venture Studio. One Continuous TRL Journey.</h2><p class="head-light-sub">SVAASA creates a connected innovation pathway rather than treating innovation, incubation, piloting and market access as separate activities.</p></div><div class="trl-rail" id="trlRail"><div class="trl-track" aria-hidden="true"><div class="trl-track-fill" id="trlFill"></div></div><div class="trl-stage"><div class="trl-dot"></div><span class="trl-range">TRL 1–2</span><h3>Problem Discovery &amp; Early Research</h3><p class="trl-programme">Stockholm Junior Water Prize — India</p></div><div class="trl-stage"><div class="trl-dot"></div><span class="trl-range">TRL 2–3</span><h3>Ideation &amp; Concept Validation</h3><p class="trl-programme">Ideas to Impact — i2I</p></div><div class="trl-stage"><div class="trl-dot"></div><span class="trl-range">TRL 4–6</span><h3>Prototype &amp; Industrial Pilot</h3><p class="trl-programme">Carbon Zero Challenge — CZC</p></div><div class="trl-stage"><div class="trl-dot"></div><span class="trl-range">TRL 7+</span><h3>Scale &amp; Deployment</h3><p class="trl-programme">SVAASA</p></div></div></div></section>
+<section class="trl" id="model"><div class="section-inner"><div class="section-head"><span class="eyebrow eyebrow-light">The SVAASA Model</span><h2 class="head-light">One Venture Studio. One Continuous TRL Journey.</h2><p class="head-light-sub">SVAASA creates a connected innovation pathway rather than treating innovation, incubation, piloting and market access as separate activities.</p></div><div class="model-body"><div class="verticals" role="tablist" aria-label="Verticals"><button type="button" class="v-accel is-on" role="tab" aria-selected="true" data-vpanel="accel"><b>01</b><span>Startup Accelerator</span></button><button type="button" class="v-skill" role="tab" aria-selected="false" data-vpanel="skilling"><b>02</b><span>Skilling courses</span></button><button type="button" class="v-msme" role="tab" aria-selected="false" data-vpanel="msme"><b>03</b><span>Capacity building of MSMEs</span></button><button type="button" class="v-consult" role="tab" aria-selected="false" data-vpanel="consult"><b>04</b><span>Industrial consultancy</span></button></div><div class="trl-rail" id="trlRail" data-panel="accel"><div class="trl-track" aria-hidden="true"><div class="trl-track-fill" id="trlFill"></div></div><div class="trl-stage"><div class="trl-dot"></div><span class="trl-range">TRL 1–2</span><h3>Problem Discovery &amp; Early Research</h3><p class="trl-programme"><a href="https://sjwpindia.in/" target="_blank" rel="noopener noreferrer">Stockholm Junior Water Prize — India</a></p></div><div class="trl-stage"><div class="trl-dot"></div><span class="trl-range">TRL 2–3</span><h3>Ideation &amp; Concept Validation</h3><p class="trl-programme"><a href="https://ideastoimpact.co.in/" target="_blank" rel="noopener noreferrer">Ideas to Impact — i2I</a></p></div><div class="trl-stage"><div class="trl-dot"></div><span class="trl-range">TRL 4–6</span><h3>Prototype &amp; Industrial Pilot</h3><p class="trl-programme"><a href="https://czeroc.in/" target="_blank" rel="noopener noreferrer">Carbon Zero Challenge — CZC</a></p></div><div class="trl-stage"><div class="trl-dot"></div><span class="trl-range">TRL 7+</span><h3>Scaling and Deployment</h3><p class="trl-programme">SVAASA</p></div></div><div class="vpanel" data-panel="skilling" hidden><h3>Skilling courses</h3><p>Training for students, researchers and professionals working on sustainability.</p></div><div class="vpanel" data-panel="msme" hidden><h3>Capacity building of MSMEs</h3><p>Working with MSMEs so sustainable technologies can be used in their plants.</p></div><div class="vpanel" data-panel="consult" hidden><h3>Industrial consultancy</h3><p>Advice to industry on testing and putting sustainable technologies to work.</p></div></div></div></section>
 
 <section class="functions"><div class="section-inner"><div class="functions-pillars">
 <article class="pillar-card pillar-card--studio reveal"><div class="pillar-head"><span class="pillar-num">01</span><div class="pillar-title-row"><span class="pillar-icon" aria-hidden="true"><i class="fa-solid fa-seedling"></i></span><h3 class="pillar-title">Studio CoCreating Startups</h3></div></div><p class="pillar-body">Bringing industry and entrepreneurs into an active co-building studio with academia, providing hands-on engineering, research, analytical and design support for hardware and deep-tech prototypes.</p><div class="pillar-features"><div class="pillar-feature"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i><span>Idea to Prototype</span></div><div class="pillar-feature"><i class="fa-solid fa-users" aria-hidden="true"></i><span>Research &amp; Design Support</span></div><div class="pillar-feature"><i class="fa-solid fa-flask" aria-hidden="true"></i><span>Deep-tech Prototypes</span></div></div></article>
@@ -385,7 +446,6 @@ section{padding:64px 0}
 
 <section class="ecosystem" id="ecosystem"><div class="section-inner"><div class="section-head"><span class="eyebrow">An Ecosystem Built for Collaboration</span><h2>Stakeholders who play complementary roles in taking sustainable technologies from innovation to impact.</h2></div><div class="ecosystem-wheel" id="ecosystemWheel"><svg class="eco-lines" viewBox="0 0 600 600" aria-hidden="true"><g stroke="currentColor" stroke-width="1.5" fill="none" stroke-dasharray="6 4" opacity="0.5"><line x1="300" y1="300" x2="300" y2="70"/><line x1="300" y1="300" x2="497" y2="160"/><line x1="300" y1="300" x2="530" y2="380"/><line x1="300" y1="300" x2="410" y2="540"/><line x1="300" y1="300" x2="190" y2="540"/><line x1="300" y1="300" x2="70" y2="380"/><line x1="300" y1="300" x2="103" y2="160"/></g><g stroke="currentColor" stroke-width="1.5" fill="none" stroke-dasharray="6 4" opacity="0.35"><line x1="300" y1="70" x2="497" y2="160"/><line x1="497" y1="160" x2="530" y2="380"/><line x1="530" y1="380" x2="410" y2="540"/><line x1="410" y1="540" x2="190" y2="540"/><line x1="190" y1="540" x2="70" y2="380"/><line x1="70" y1="380" x2="103" y2="160"/><line x1="103" y1="160" x2="300" y2="70"/></g></svg><div class="eco-center"><span class="eco-center-title">SVAASA<br>+ EcoStartups</span><span class="eco-center-sub">Co-create · Validate · Scale · Impact</span></div><div class="eco-node eco-maroon" style="--x:300; --y:70;" tabindex="0"><svg class="eco-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20M6 20V10l6-6 6 6v10M10 20v-6h4v6"/></svg><h4>Industry &amp; MSMEs</h4><p>Real-world challenges, pilot testbeds, scale-up.</p></div><div class="eco-node eco-green" style="--x:497; --y:160;" tabindex="0"><svg class="eco-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"/></svg><h4>Academic R&amp;D</h4><p>Research, innovation, talent and technology.</p></div><div class="eco-node eco-royal" style="--x:530; --y:380;" tabindex="0"><svg class="eco-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><h4>National &amp; International ESOs</h4><p>Policy, collaboration, global networks.</p></div><div class="eco-node eco-lime" style="--x:410; --y:540;" tabindex="0"><svg class="eco-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><h4>Investors</h4><p>Capital, mentorship, market access.</p></div><div class="eco-node eco-cyan" style="--x:190; --y:540;" tabindex="0"><svg class="eco-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg><h4>Incubators</h4><p>Mentoring, infrastructure, business support.</p></div><div class="eco-node eco-navblue" style="--x:70; --y:380;" tabindex="0"><svg class="eco-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M6 6V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v2"/><line x1="12" y1="10" x2="12" y2="14"/><line x1="10" y1="12" x2="14" y2="12"/></svg><h4>Government</h4><p>Regulatory support, incentives, policies.</p></div><div class="eco-node eco-royal" style="--x:103; --y:160;" tabindex="0"><svg class="eco-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 4.5-2 4.5s3.24-.5 4.5-2c.71-.84.71-2.16 0-3-.84-.71-2.16-.71-3 0z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.95L19.5 4.5s-.5 3.24-2 4.5c-1.26 1.5-3.95 2-3.95 2L12 15z"/><line x1="9" y1="12" x2="4.5" y2="16.5"/></svg><h4>Startups</h4><p>Transform validated technologies into ventures.</p></div></div></div></section>
 
-<section class="timeline" id="programmes"><div class="section-inner"><div class="section-head"><span class="eyebrow">From Programmes to SVAASA</span><h2>From identifying a problem to creating a scalable sustainable venture.</h2></div><ol class="timeline-list"><li class="timeline-item reveal"><span class="timeline-marker"></span><div class="timeline-body"><span class="timeline-trl">TRL 1–2</span><h3>Problem Discovery &amp; Early Research</h3><p>Students and citizens identify water and sustainability challenges and develop early-stage innovations.</p><div class="timeline-programme-foot"><a class="timeline-programme-link" href="https://sjwpindia.in/" target="_blank" rel="noopener noreferrer">Stockholm Junior Water Prize — India</a><a class="timeline-programme-logo" href="https://sjwpindia.in/" target="_blank" rel="noopener noreferrer" aria-label="Stockholm Junior Water Prize — India website"><img src="static/images/programmes/sjwp-india.png?v=6" alt="Stockholm Junior Water Prize — India"></a></div></div></li><li class="timeline-item reveal"><span class="timeline-marker"></span><div class="timeline-body"><span class="timeline-trl">TRL 2–3</span><h3>Ideation &amp; Concept Validation</h3><p>Undergraduate students develop climate and sustainability ideas and progress them towards proof-of-concept.</p><div class="timeline-programme-foot"><a class="timeline-programme-link" href="https://ideastoimpact.co.in/" target="_blank" rel="noopener noreferrer">Ideas to Impact — i2I</a><a class="timeline-programme-logo" href="https://ideastoimpact.co.in/" target="_blank" rel="noopener noreferrer" aria-label="Ideas to Impact — i2I website"><img src="static/images/programmes/ideas-to-impact.png" alt="Ideas to Impact challenge — i2i"></a></div></div></li><li class="timeline-item reveal"><span class="timeline-marker"></span><div class="timeline-body"><span class="timeline-trl">TRL 4–6</span><h3>Prototype &amp; Industrial Pilot</h3><p>Early-stage startups and postgraduate/research teams develop functional prototypes and undertake pilot testing.</p><div class="timeline-programme-foot"><a class="timeline-programme-link" href="https://czeroc.in/" target="_blank" rel="noopener noreferrer">Carbon Zero Challenge — CZC</a><a class="timeline-programme-logo" href="https://czeroc.in/" target="_blank" rel="noopener noreferrer" aria-label="Carbon Zero Challenge website"><img src="static/images/programmes/carbon-zero-challenge.png" alt="Carbon Zero Challenge"></a></div></div></li><li class="timeline-item timeline-item-final reveal"><span class="timeline-marker timeline-marker-final"></span><div class="timeline-body"><span class="timeline-trl">TRL 7+</span><h3>SVAASA</h3><p>Scale &amp; Deployment. Revenue-stage startups progress towards commercial-scale market deployment and corporate off-take.</p></div></li></ol></div></section>
 
 <section class="impact" id="impact"><div class="section-inner"><div class="section-head"><span class="eyebrow">Overall Impact</span><h2>Overall impact of SVAASA IIT Madras across air, water, land and waste.</h2><span class="tag-context">CZC · i2I · SVAASA ecosystem outcomes</span></div><div class="impact-grid"><div class="impact-stat reveal"><span class="impact-number" data-count="120">0</span><span class="impact-label">POCs</span></div><div class="impact-stat reveal"><span class="impact-number" data-count="145">0</span><span class="impact-label">Prototypes</span></div><div class="impact-stat reveal"><span class="impact-number" data-count="80">0</span><span class="impact-label">Pilots</span></div><div class="impact-stat reveal"><span class="impact-number" data-count="1000" data-suffix="+">0</span><span class="impact-label">Individuals trained</span></div><div class="impact-stat reveal"><span class="impact-number" data-prefix="INR " data-count="8.5" data-suffix=" Cr">0</span><span class="impact-label">Funded</span></div><div class="impact-stat reveal"><span class="impact-number" data-count="65">0</span><span class="impact-label">Innovations in progress</span></div><div class="impact-stat reveal"><span class="impact-number" data-count="40">0</span><span class="impact-label">Startups formed</span></div><div class="impact-stat reveal"><span class="impact-number" data-count="30">0</span><span class="impact-label">Startups at Series A</span></div></div></div></section>
 
@@ -414,7 +474,7 @@ section{padding:64px 0}
 
 <footer class="site-footer footer-wide"><div class="section-inner footer-grid">
 <div class="footer-brand"><div class="footer-brand-stack"><div class="footer-logo-panel"><img src="static/images/logo/svaasa.png" alt="SVAASA IIT Madras" class="footer-logo"></div><p class="footer-fullform">Sustainability Ventures — Academia Alliance — Studio &amp; Accelerator.</p></div></div>
-<div class="footer-col"><h4>Explore</h4><ul class="footer-explore-list"><li><a href="#about">About</a></li><li><a href="#model">SVAASA Model</a></li><li><a href="#programmes">Programmes</a></li><li><a href="#ecosystem">Ecosystem</a></li><li><a href="#partners">Partners</a></li><li><a href="#impact">Impact</a></li><li><a href="#gallery">Gallery</a></li><li><a href="iwen/" target="_top">I-WEN Award</a></li><li><a href="#partner">Partner With Us</a></li></ul></div>
+<div class="footer-col"><h4>Explore</h4><ul class="footer-explore-list"><li><a href="#about">About</a></li><li><a href="#model">SVAASA Model</a></li><li><a href="#ecosystem">Ecosystem</a></li><li><a href="#partners">Partners</a></li><li><a href="#impact">Impact</a></li><li><a href="#gallery">Gallery</a></li><li><a href="iwen/" target="_top">I-WEN Award</a></li><li><a href="#partner">Partner With Us</a></li></ul></div>
 <div class="footer-col footer-col-details"><h4>Reach out</h4><p class="footer-address"><span class="footer-addr-line">Room no 408, Biotech block 2,</span><span class="footer-addr-line">IIT Madras</span><span class="footer-addr-line">Chennai – 600036</span></p><p class="footer-emails"><a href="mailto:svaasa.iitm@gmail.com">svaasa.iitm@gmail.com</a><a href="mailto:svaasa@iitm.ac.in">svaasa@iitm.ac.in</a></p>
 <div class="footer-socials"><a href="https://www.linkedin.com/posts/svaasa-iitm_svaasa-iitmadras-sustainability-activity-7503326397562630144-jwgT" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.139 1.45-2.139 2.935v5.671H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a><a href="https://www.instagram.com/p/DdnbVWQTQW1/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.745 1.652 4.893 4.893.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.662 4.745-4.893 4.893-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.745-1.66-4.894-4.893-.057-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.745 4.894-4.893 1.265-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.695.072 7.053.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a></div></div>
 </div><div class="footer-bottom"><div class="section-inner footer-bottom-inner"><p>© 2026 SVAASA, IIT Madras. All rights reserved.</p></div></div></footer>
@@ -422,18 +482,9 @@ section{padding:64px 0}
 <div class="gallery-lightbox" id="galleryLightbox" hidden role="dialog" aria-modal="true" aria-label="Enlarged photo"><button type="button" class="gallery-lightbox-close" id="galleryLightboxClose" aria-label="Close">&times;</button><img src="" alt="" id="galleryLightboxImg"></div>
 
 <div class="award-popup" id="awardPopup" hidden>
-<div class="award-popup-card" role="dialog" aria-modal="true" aria-labelledby="awardPopupTitle">
+<div class="award-popup-card" role="dialog" aria-modal="true" aria-label="National I-WEN MSME Award 2026">
 <button type="button" class="award-popup-close" id="awardPopupClose" aria-label="Close">&times;</button>
-<p class="eyebrow">SVAASA and Grundfos</p>
-<img class="award-popup-logo" src="static/images/logo/grundfos-blue.jpg" alt="Grundfos">
-<h2 id="awardPopupTitle">National I-WEN MSME Award 2026</h2>
-<p>A joint award for textile dyeing MSMEs, for water efficiency and energy optimisation. There is no registration fee.</p>
-<p class="award-popup-note">Units without complete water or energy data can still apply.</p>
-<div class="award-popup-actions">
-<a class="btn btn-primary" href="iwen/" target="_top">See the award</a>
-<a class="btn btn-primary" href="https://forms.gle/1HSx8jaa2YgKCXSVA" target="_blank" rel="noopener noreferrer">Apply now</a>
-<button type="button" class="btn btn-ghost-light" id="awardPopupLater" style="border-color:var(--navy);color:var(--navy)">Not now</button>
-</div>
+<a href="iwen/" target="_top"><img class="award-popup-poster" src="static/images/iwen-poster.jpg?v=new" alt="National I-WEN MSME Award 2026 poster"></a>
 </div>
 </div>
 <button class="back-to-top" id="backToTop" aria-label="Back to top"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 5l-7 7h4v7h6v-7h4z"/></svg></button>
@@ -472,6 +523,7 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isInte
 e.target.classList.add('in');var n=$('.impact-number',e.target);if(n)count(n);io.unobserve(e.target)})},{threshold:.2});
 $$('.reveal').forEach(function(el,i){el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)});
 var rail=$('#trlRail'),trlFill=$('#trlFill');if(rail&&trlFill)new IntersectionObserver(function(es,o){if(es[0].isIntersecting){trlFill.style.width='100%';o.disconnect()}},{threshold:.4}).observe(rail);
+$$('.verticals [data-vpanel]').forEach(function(btn){btn.addEventListener('click',function(){var id=btn.getAttribute('data-vpanel');$$('.verticals [data-vpanel]').forEach(function(b){var on=b===btn;b.classList.toggle('is-on',on);b.setAttribute('aria-selected',on?'true':'false')});$$('#model [data-panel]').forEach(function(panel){panel.hidden=panel.getAttribute('data-panel')!==id})})});
 var heroSlides=$$('.hero-slide');if(heroSlides.length>1&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){var hs=0;setInterval(function(){heroSlides[hs].classList.remove('is-active');hs=(hs+1)%heroSlides.length;heroSlides[hs].classList.add('is-active')},7000)}
 $$('.hex-cluster').forEach(function(cluster){
   $$('.hex-petal',cluster).forEach(function(p){
@@ -492,7 +544,7 @@ $$('.gallery-photo-card').forEach(function(card){
 if(lbClose)lbClose.addEventListener('click',closeGalleryLb);
 if(lb)lb.addEventListener('click',function(e){if(e.target===lb)closeGalleryLb()});
 addEventListener('keydown',function(e){if(e.key==='Escape'&&lb&&!lb.hidden)closeGalleryLb()});
-var awardPopup=$('#awardPopup'),awardKey='svaasa-iwen-popup';
+var awardPopup=$('#awardPopup'),awardKey='svaasa-iwen-popup-v2';
 function closeAwardPopup(){if(!awardPopup)return;awardPopup.hidden=true;document.body.style.overflow='';try{sessionStorage.setItem(awardKey,'1')}catch(err){}}
 if(awardPopup){var seen=false;try{seen=sessionStorage.getItem(awardKey)==='1'}catch(err){}
 if(!seen){awardPopup.hidden=false;document.body.style.overflow='hidden'}
@@ -500,7 +552,7 @@ awardPopup.addEventListener('click',function(e){if(e.target===awardPopup)closeAw
 var awardClose=$('#awardPopupClose'),awardLater=$('#awardPopupLater');
 if(awardClose)awardClose.addEventListener('click',closeAwardPopup);
 if(awardLater)awardLater.addEventListener('click',closeAwardPopup);
-$$('.award-popup-actions a').forEach(function(a){a.addEventListener('click',function(){try{sessionStorage.setItem(awardKey,'1')}catch(err){}})});
+$$('.award-popup-card a').forEach(function(a){a.addEventListener('click',function(){try{sessionStorage.setItem(awardKey,'1')}catch(err){}})});
 addEventListener('keydown',function(e){if(e.key==='Escape'&&awardPopup&&!awardPopup.hidden)closeAwardPopup()});
 }
 function goHash(){var id=location.hash;if((!id||id==='#top')&&window.parent&&window.parent!==window){try{id=window.parent.location.hash}catch(e){}}if(!id||id==='#top'){scrollTo(0,0);return}var el=$(id);if(!el)return;scrollTo(0,el.getBoundingClientRect().top+scrollY-(header?header.offsetHeight:0)-12)}
