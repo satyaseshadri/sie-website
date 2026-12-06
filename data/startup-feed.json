@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T10:58:14.490Z",
+  "updated": "2026-12-06T10:39:11.245Z",
   "items": [
     {
       "startup": "Inbound Aerospace",
@@ -7,6 +7,13 @@
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcWpoeDRhLWNNaXBOUm1VZGhhSTluVDdpYlU4QldPRk1yOXRjcnFTaHcwVmZmVkVQSEF0bmQ0T1BCZFI1QmUwUElOaGRXaTM4VEJ1Z185ajh3ZFBxN19LcnpFbFUzaXg3RUxyVnhRRUpzLUtlSlBhdkVCUFBHYjhOYUwxaVRDX2NHOS1RaUFiWU4weUxwYXBocGpFRVd6Vkg0NnR0ZXBTMDhfZlZFQ3VPME8yc3I5RGFDc25MaWdITzVPTERsX2paUnItQy1CeURQcVE0NW1KWdIB3AFBVV95cUxOZk9fRldXakxoUGt3SEk3azNHRHlZM21ZRVg5MTl4MjJVQmtfaEstd21rMkxxME1uaHcza3hxSTZ5VUlOQTZsSHFQVC00T0ZCTzRCV3RmblRLcHd0YXFFVENWMTdKTnZsU0NsU3cxVUUyUDM1NGRwRTlnVlJBeUN5bklpYi1Nd0FoNnVITDBDUEp2VndjdU5uaW52ZFcxVWFhWmQ2MXJqY0oxYzNiSW1YR1NkMWJsUXhpak5QakR2X3FnemRORjVDLThwaXJpQlh5bTd3bkxhZlBNY3Fp?oc=5",
       "date": "2026-11-03",
       "source": "Business Standard"
+    },
+    {
+      "startup": "Clueso",
+      "title": "IIT Madras alumni-founded AI video creation startup Clueso raises $10 million in funding",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYUhRQ3doMVhuYUxabjZXVTl2dDFseDVscndnVFNYTXZ4Sk8wY2Z4SGc2RTIxVGNzeEtYaDFrTzVOM3hfQnJrMW5qRVZHVjU5V0c2Yl9sNHZjbXBNWFhzUVdvRWVPb0RTSXFNRHJSM3BpLVFiYVB0cnNhUFhpOGctOHh1SGlHb1RKSzdsdDY2ZkRia1RMQ0FXZ1QxOTk5LWl4dkdIdE1rX3BJVXlMTjBtVmFLRHhMbjh1eU15U29Lc05KZzVWN2ZndTVGMVdIR1HSAc8BQVVfeXFMTmFIUUN3aDFYbmFMWm42V1U5dnQxbHg1bHJ3Z1RTWE12eEpPMGNmeEhnNkUyMVRjc3hLWGgxa081TjN4X0JyazFuakVWR1Y1OVdHNmJfbDR2Y21wTVhYc1FXb0VlT29EU0lxTURyUjNwaS1RYmFQdHJzYVBYaThnLTh4dUhpR29USks3bHQ2NmZEYmtUTENBV2dUMTk5OS1peHZHSHRNa19wSVV5TE4wbVZhS0R4TG44dXlNeVNvS3NOSmc1VjdmZ3U1RjFXSEdR?oc=5",
+      "date": "2026-10-17",
+      "source": "Indian Startup News"
     },
     {
       "startup": "Waterfly Technologies",
@@ -66,10 +73,10 @@
     },
     {
       "startup": "Arctus Aerospace",
-      "title": "[Update] Arctus Aerospace Raises $2.6 Mn To Build UAVs For Earth Observation",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcjdCcVEtajFyYlpzdUZhWXV6ODgwd3VUYi00NVotcnNWdng2bGhYUkctYk5NSTJRZ1VCVGdxVHNLYVBlbUJuaTRhbXdlWTAtU3JGSi1HY3lkd2JSazNlVFlCczQyWEF1OW42UnEtb3VPNVNWZktzSGlBVDdZZzF3V3JrenNIVS0zWWZRa2NBRWpWNDVPeDNqTzB2VlBMb2EybFE?oc=5",
+      "title": "Arctus Aerospace secures $2.6 million from Version One Ventures, others",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWmFpWG1lMTVpekJJN0FWYTBIM0lOeXFQLTN4NTlFazlPR1pqbnV1ZzRmelY3WV9qS3BIV0RDUThEUm1SSDdUOUlvTkNfVVZoMGVxV0wxRGM2blRRTFplalI3dGdRdUQxSU8wUmpLMTVNeEFJN1RXdzdvbzRSS1FfcW02Skp1NWs3TEU0T296Z3g5SlJGU2MzZm5ibGFOS1l4LVpuS1pXNzM5MkU3eEJZZGVzY1g3UjdkRVVYMWRrbGZCZ1dqcExfQ19BTUhTNWdacHfSAdcBQVVfeXFMUGVxc2JlMUxUbHpkWk9vcndiNm9mQkhhUFlBbUtjVUxJRXIwSEZ2d1hPbS1EYkF1cFZOQW5UTHhUOHZTUlhGOEREOWFMR2hNb0dZS3QtRnZXZ0l4VzBVbkNwemU2NnMybXlBZ2xadE1EWHFsaG1IUkxqQnU0VmNIY3ZfXzRqVFRDaHAxLUI5TXpWZW1jVkw0M09qWnNMMXlEcFJRQWZ6blJLc25hMG1Mbkh2WlFSLWd0SnBaWHVkSkZNUmtKX2FDdm9uSW04VEtIeFlfTmNxNWs?oc=5",
       "date": "2025-11-26",
-      "source": "Inc42"
+      "source": "The Economic Times"
     },
     {
       "startup": "Plenome Technologies",
@@ -98,13 +105,6 @@
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNmFfUVh3NDRDRUJpRUdJZTVsN3ptNEQwRnp4ajVtTFRLOEpSUGs0c09EVjBMcWY4aWlfRzJYSlVkTmt6aWdwRlVYY2hTS3BnSDkyTFJCUmV6NkpydWVSUGRIaFVTdVVmQm15OWNhUG56S2VfbklQYzBjcmNFbWotQWI0b1VDVGdNaW5tZkdzWjFqSWVJWi1TT1pSMXB2NTBBOHdVOG90OWFNc0dOWW4wNXpyOEtYekRzTGNod3VPNXJkaWhjdDZuZl9Db09tVVhoY0g5WDNFU1dlUdIB4AFBVV95cUxNMWd5WGVtTTRUUHEwLTE3emZPUE1wX2dSc2dubHlZY2RZYjMwcXI0Ty0wX05EcFB4MzFmMUpGWFJyMEVXTW5SR182ZWNycGVGaVN0Qk50ZjM3TzRIV3pMM0pEUWswWUs4QklWbTB3Y0d1MTd5TVE4NDExNU9ZaE4ycDB3ckVsWjN4MTJwYllBbGlFQ0RyTW9TOGs1aE9fREtjY0dkeER3enlYcFZDN2c3WkZfSGVLSzdJa20wV2Yta3FkQzdzc0c4QjZXckZaQjhvbmU3WC1Nd05obE1YcG5QNQ?oc=5",
       "date": "2025-02-27",
       "source": "The Hindu"
-    },
-    {
-      "startup": "Modulus Housing",
-      "title": "Tvasta, an IIT-Madras incubated startup, has built India’s first 3D printed villa in Pune for Godrej Properties. Using automated construction techniques, Tvasta ensures faster completion, better insulation, and lower energy consumption. The startup repurposes c",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00OG0wTFZDN3VVOTVycHNGQl96cGJmYnpnY1VLeUFEb243aFVSRDE4dTM2Y1lYWmRkMmxNMXNTWktySW5KX1VJRGxYQjI2azVicHc?oc=5",
-      "date": "2025-02-13",
-      "source": "Instagram"
     },
     {
       "startup": "Krishaka",
