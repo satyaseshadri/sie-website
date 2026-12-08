@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T11:51:15.295Z",
+  "updated": "2026-12-08T13:30:29.510Z",
   "items": [
     {
       "startup": "Inbound Aerospace",
@@ -42,13 +42,6 @@
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ09UemlBZWxiLTI2VzF1bHlpSUhQNGRMVlJKQzZ4RDFrdlpnZTRObjA3ZHNaeDVPMklfQlhFbjZKRjZrSTFuYjlVTEswU041eFdDcldDRDVYbU9EdXdFc1IwSVBQcXY0c1dHVWI2NWlZbnlKTVJ0TUQzQWUxSi00UmU5VWtDZjBta1Q3VXRWOUxlQzBvNVgwRVdEcDlEZHp5TTBIeEFoM0VoeG9ocEl6X093SmlocW5wRExj?oc=5",
       "date": "2026-09-04",
       "source": "LinkedIn"
-    },
-    {
-      "startup": "Prescribe",
-      "title": "Meta raises concerns over 3-hour timeline for takedown of social media content",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQUpEcnZSS0FzQWZPWnZHVkRiOWhodGZkeU9FZFdaWGcwWGpHdlNSMjJnZ0pqQUlpYk1VRDlCZDRlZ0lLZ3VKQTR6MGZfZDJVSnhld1AxZ21UNl85QTlLUUVGSkpxTUJTU2d3MmxNZXdjU0YzamZIUGZQMm9pdU15UXEyUERqNUJrdVFmeWw4M0c2c2VhcS1ZdVhfODdLZWJJQ2ZSekh1R1A5WW5sYkc00gG2AUFVX3lxTE9EQnQ3dGZnZFRBWDExbG5ucldleVMwbUxPLUxnSGhLa1k2Rjhtc2YtcGQ5dXRNUlU0Wko1eXlqemFHTG9SbXJVLUtHaWlPN094cmtNUGl0WlJpaFFsNV9JNTEzZk5wMEdkMlNZRzhnU1JkUkVveDc2c1NwRV9leFJzOVJrbHNEdTlFc3NzWEpzYmFIN3ZSNUhURUc4M3o1N2gxdmpMejYyMlhYdEV4RjB1Y2NkdGZB?oc=5",
-      "date": "2026-02-17",
-      "source": "The Indian Express"
     },
     {
       "startup": "Modulus Housing",
@@ -121,10 +114,24 @@
       "source": "Manufacturing Today India"
     },
     {
+      "startup": "UrbanMatrix Technologies",
+      "title": "Drone tech startup UrbanMatrix raises Rs 6 cr in pre-Series A led by Inflection Point Ventures",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTEhzN3pZeGRKRUE4R19hNENQdElwOE5pNjA5TmxNSGFTa0ppN0wyV3hSOFpFbGdTVmxlN2MzYWd0aUM4TnNKaXVlX3hXQkE1WWxoVEpQZ0d6clk0U3lMRmR0LVFTaGFNSFJNUzdCUVNFbVN0ZGZ1bGVjMVphNlZfb1ptYzF3RmxmeTJjaU11LXlVSU83TTZJb3dBc0tMcE4wRFZ2Vk9RVnUwTDFyNkFfQzFfSzBqT2RNWlBWU3VkTzV5a0g4SVNUZEJqSEdOck5ZQm1tT2paa2h1cnE3VHh4SXh6eXRTR2tOOUpTaGhvLUVTZHoyUkHSAfsBQVVfeXFMUDBjSmlZcVlnYnZ6eXMwU015UEs5M0huU2VFU0pxNFN5WWlBcVFxTHNKWnBhRldNZ3RhY2JPT3ZVLXZ2U3pySmpTM3V0Q195REthc0k4Z19TUUtQMW9feVY4ZW8yMHFvREg1NjlVTHhEU18tc1BXY0Z5TGpUc2pzWTFnQUdpSnVwX2xvLUdKVktPcnllQUw5elcxZGNJZ2ZDdGJSVkVQdkJVbEVWYUoyTWlMeUF5d05FMUhJbElGczFadExkelhsN1VwOHFqTXBTTWNpOURkWkJvTDFqdV9rUEdjX2lVQ0M3ZnhnX0E2WmdWU2tlelhic1hSTUU?oc=5",
+      "date": "2023-10-26",
+      "source": "ET Telecom"
+    },
+    {
       "startup": "InfyU Labs",
       "title": "[Funding alert] Agritech startup InfyU Labs raises Rs 1.8 Cr in seed round from IAN",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZjZ4SFY5QWg3X2FjMEtkYW5BY2Z0VU9LOVQ0OFpadFJIUUl0NmsyVUtBQW9IenVmMUF4dnNnbUM3VWxpbmFqeC1CVklOdzZFa1g4RDdDaFVSTnZ0TlBHVG1qM1diN01sRGJPV2dmNlcydjlSUU1uQllQWGhMdVRPeV92dXFwS3lQcElKQUUzQzJRQ0p1S2JWQzRxeF91clI0RVNJ?oc=5",
       "date": "2021-09-07",
+      "source": "YourStory.com"
+    },
+    {
+      "startup": "UrbanMatrix Technologies",
+      "title": "[Funding alert] Drone startup UrbanMatrix Technologies raises Rs 1.2 Cr",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON2Q3dzBjNXBkWW01MDU1S3FaSFdjX1MwbmpULU1WUlRlNE14NDc1cHdacmpWZW40MlFjSHdRLTVLZm9MU3lmR1FUdmR2d0NtNU5tejZJOEZlWlktUDd5YU1EaGhfS2lxcV9LWjBTdGtjUzlsRFlqM2Q0MHhyOUxWdVJCNTgtbG8?oc=5",
+      "date": "2021-08-05",
       "source": "YourStory.com"
     },
     {
