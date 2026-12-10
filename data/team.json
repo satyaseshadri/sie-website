@@ -127,7 +127,7 @@
       "name": "Mr. Elango",
       "role": "Facility Supervisor",
       "email": "facilitysupervisor2@sie.iitm.ac.in",
-      "photo": "",
+      "photo": "/images/people/elango.png",
       "linkedin": ""
     },
     {
@@ -144,7 +144,6 @@
       "photo": "/images/people/suvanya.jpg",
       "linkedin": ""
     },
-    
     {
       "name": "Mr. Velankanni Robert",
       "role": "Senior Office Assistant",
@@ -345,42 +344,50 @@
           "role": "Advisor",
           "linkedin": "https://www.linkedin.com/in/dr-vimal-edachery-a15425aa/"
         },
-
-        { "name": "Dr. Ramesh Nayaka", 
-          "role": "Advisor", 
+        {
+          "name": "Dr. Ramesh Nayaka",
+          "role": "Advisor",
           "linkedin": "https://www.linkedin.com/in/dr-ramesh-nayaka-aa17b347/"
         },
-        { "name": "Prof. Bala Ramadurai",
-         "role": "Advisor", 
-         "linkedin": "https://www.linkedin.com/in/balaramadurai/" 
+        {
+          "name": "Prof. Bala Ramadurai",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/balaramadurai/"
         },
-        { "name": "Prof. Nandan Kumar Sinha", 
-          "role": "Guide", 
+        {
+          "name": "Prof. Nandan Kumar Sinha",
+          "role": "Guide",
           "linkedin": "https://www.linkedin.com/in/nandan-kumar-sinha-8a507014/"
         },
-        { "name": "Prof. John Augustine", 
-          "role": "Advisor", 
+        {
+          "name": "Prof. John Augustine",
+          "role": "Advisor",
           "linkedin": "https://www.linkedin.com/in/johnaugustine/"
         },
-        { "name": "Prof. A.R Ganesan", 
-          "role": "Technical Advisor", 
-          "linkedin": "https://www.linkedin.com/in/a-r-ganesan-2159182a/" 
+        {
+          "name": "Prof. A.R Ganesan",
+          "role": "Technical Advisor",
+          "linkedin": "https://www.linkedin.com/in/a-r-ganesan-2159182a/"
         },
-        { "name": "Prof. Varadhan SKM", 
-          "role": "Advisor", 
-          "linkedin": "https://www.linkedin.com/in/varadhanskm/" 
+        {
+          "name": "Prof. Varadhan SKM",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/varadhanskm/"
         },
-        { "name": "Dr. Hariharan K", 
-         "role": "Advisor", 
-         "linkedin": "https://www.linkedin.com/in/hariharankrish/" 
+        {
+          "name": "Dr. Hariharan K",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/hariharankrish/"
         },
-        { "name": "Prof. Mukesh Doble", 
-          "role": "Advisor", 
-          "linkedin": "https://www.linkedin.com/in/mukesh-doble-a213352/" 
+        {
+          "name": "Prof. Mukesh Doble",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/mukesh-doble-a213352/"
         },
-        { "name": "Dr. V Sriram", 
-          "role": "Advisor",  
-          "linkedin": "" 
+        {
+          "name": "Dr. V Sriram",
+          "role": "Advisor",
+          "linkedin": ""
         },
         {
           "name": "Prof. Boby George",
@@ -539,7 +546,7 @@
     },
     {
       "name": "Prof. Prabhu Rajagopal",
-      "affiliation": "Director in Charge,                 IITM Zanzibar",
+      "affiliation": "Director in Charge, IITM Zanzibar",
       "linkedin": "https://www.linkedin.com/in/prabhu-rajagopal-041ab74/"
     },
     {

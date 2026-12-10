@@ -12,7 +12,7 @@
     "win": "3rd internationally — Sasol Solar Challenge 2026 (1,192 km)",
     "note": "Raced in South Africa across 8 days and recorded the highest distance by an Indian team on Day 5.",
     "image": "/images/agnirath-sasol.jpg",
-    "alt": "AgniRath solar car Aagneya racing at the Sasol Solar Challenge",
+    "alt": "Team AgniRath with solar car Aagneya at the Sasol Solar Challenge 2026 in South Africa",
     "link": "https://ddnews.gov.in/en/iit-madras-team-secures-third-place-at-sasol-solar-challenge-in-south-africa/"
   },
   {
@@ -27,21 +27,21 @@
     "team": "Raftar Formula Racing",
     "win": "2nd overall, Electric — Formula Bharat 2026",
     "note": "Finished 2nd in the electric category at Formula Bharat 2026.",
-    "image": "/images/cfi-formula.jpg",
-    "alt": "Raftar Formula Racing team at Formula Bharat"
+    "image": "/images/raftar-fb2026.jpg",
+    "alt": "Raftar Formula Racing team on stage at Formula Bharat 2026"
   },
   {
     "team": "Team Anveshak",
     "win": "3rd overall + RADO Mission Award — International Rover Challenge 2026",
     "note": "Finished 2nd runner-up at the International Rover Challenge 2026 and took the RADO Mission Award.",
-    "image": "/images/anveshak.jpg",
-    "alt": "Team Anveshak with their Mars rover"
+    "image": "/images/anveshak-irc2026.jpg",
+    "alt": "Team Anveshak Mars rover at the International Rover Challenge 2026"
   },
   {
     "team": "Team AgniRath",
     "win": "First Indian team in 15 years to cover 600+ km — World Solar Challenge 2025",
     "note": "Covered 600+ km at the World Solar Challenge in Australia — the first Indian team to do so in 15 years.",
-    "image": "/images/hyperloop.jpg",
-    "alt": "Team AgniRath at the World Solar Challenge finish line in Adelaide"
+    "image": "/images/agnirath-wsc2025.jpg",
+    "alt": "Team AgniRath with solar car Aagneya at the World Solar Challenge 2025 in Australia"
   }
 ]

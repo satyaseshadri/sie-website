@@ -14,7 +14,7 @@ export const metadata = {
 };
 
 const STACK = [
-  { step: '01', name: 'Tinker', who: 'Centre for Innovation (CFI)', desc: "India's largest 24/7 student-run innovation lab. 14 clubs, 8 competition teams, 73 live projects. Walk in with an idea, walk out with a product.", href: 'https://cfi.iitm.ac.in', accent: 'border-t-brand-red', external: true },
+  { step: '01', name: 'Tinker', who: 'Centre for Innovation (CFI)', desc: "India's largest 24/7 student-run innovation lab. 13 clubs, 8 competition teams, 47 live projects. Walk in with an idea, walk out with a product.", href: 'https://cfi.iitm.ac.in', accent: 'border-t-brand-red', external: true },
   { step: '02', name: 'Pre-incubate', who: 'Nirmaan', desc: "The country's first on-campus pre-incubator. Pratham (₹2L) and Akshar (₹5L) programmes take teams from idea to MVP with mentorship and workspace.", href: 'https://nirmaan.iitm.ac.in', accent: 'border-t-brand-green', external: true },
   { step: '03', name: 'Learn', who: 'MS · PhD · Courses', desc: 'A research degree where your startup is your thesis, doctoral research on innovation, and founder-led electives for every IITM student.', href: '/programs/', accent: 'border-t-brand-blue' },
   { step: '04', name: 'Fund', who: 'Founder-in-Residence', desc: 'UG-FIR and PG-FIR fellowships pay recent graduates and research scholars to build their companies full-time.', href: '/programs/ugfir/', accent: 'border-t-accent' },
@@ -141,7 +141,7 @@ export default function Home() {
         className="border-y border-navy/10 bg-accent-pale/40"
         kicker="Proof, not promises"
         title="₹150 Cr+ raised by ventures from this ecosystem"
-        lead="Student and alumni companies pre-incubated at Nirmaan are raising serious rounds in spacetech, construction tech, healthcare and climate — on a combined Nirmaan portfolio now valued at over ₹1,000 crore."
+        lead="Student and alumni companies pre-incubated at Nirmaan are raising serious rounds in spacetech, construction tech, healthcare and climate — on a combined Nirmaan portfolio now valued at ₹1,245 crore."
       >
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {startups.slice(0, 6).map((s) => (
