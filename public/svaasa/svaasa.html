@@ -484,7 +484,7 @@ section{padding:64px 0}
 <div class="award-popup" id="awardPopup" hidden>
 <div class="award-popup-card" role="dialog" aria-modal="true" aria-label="National I-WEN MSME Award 2026">
 <button type="button" class="award-popup-close" id="awardPopupClose" aria-label="Close">&times;</button>
-<a href="iwen/" target="_top"><img class="award-popup-poster" src="static/images/iwen-poster.jpg?v=new" alt="National I-WEN MSME Award 2026 poster"></a>
+<a href="iwen/" target="_top"><img class="award-popup-poster" src="static/images/iwen-poster.jpg?v=3" alt="National I-WEN MSME Award 2026 poster"></a>
 </div>
 </div>
 <button class="back-to-top" id="backToTop" aria-label="Back to top"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 5l-7 7h4v7h6v-7h4z"/></svg></button>
@@ -544,7 +544,7 @@ $$('.gallery-photo-card').forEach(function(card){
 if(lbClose)lbClose.addEventListener('click',closeGalleryLb);
 if(lb)lb.addEventListener('click',function(e){if(e.target===lb)closeGalleryLb()});
 addEventListener('keydown',function(e){if(e.key==='Escape'&&lb&&!lb.hidden)closeGalleryLb()});
-var awardPopup=$('#awardPopup'),awardKey='svaasa-iwen-popup-v2';
+var awardPopup=$('#awardPopup'),awardKey='svaasa-iwen-popup-v3';
 function closeAwardPopup(){if(!awardPopup)return;awardPopup.hidden=true;document.body.style.overflow='';try{sessionStorage.setItem(awardKey,'1')}catch(err){}}
 if(awardPopup){var seen=false;try{seen=sessionStorage.getItem(awardKey)==='1'}catch(err){}
 if(!seen){awardPopup.hidden=false;document.body.style.overflow='hidden'}

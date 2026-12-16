@@ -39,6 +39,13 @@
       "linkedin": "https://www.linkedin.com/in/nandhini-k-s-71777748"
     },
     {
+      "name": "Mr.Arunvel",
+      "role": "Chief Innovation Officer",
+      "email": "cio@sie.iitm.ac.in",
+      "photo": "/images/people/Arunvel.jpg",
+      "linkedin": "https://www.linkedin.com/in/tarunvel/"
+    },
+    {
       "name": "Ms. Krishnaveni S.",
       "role": "Finance Manager",
       "email": "finance-manager@sie.iitm.ac.in",
@@ -262,57 +269,12 @@
         {
           "name": "Prof. Vijayalakshmi",
           "role": "Advisor",
-          "linkedin": ""
-        },
-        {
-          "name": "Dr. Abhijit P. Deshpande",
-          "role": "Advisor",
-          "linkedin": "https://www.linkedin.com/in/abhijit-deshpande-55ba3224a/"
-        },
-        {
-          "name": "Prof. Basavaraja Madivala Gurappa",
-          "role": "Advisor",
-          "linkedin": "https://www.linkedin.com/in/basaiitm/"
-        },
-        {
-          "name": "Prof. G. Sai Krishnan",
-          "role": "Advisor",
-          "linkedin": "https://www.linkedin.com/in/sai-krishnan-9a0442197/"
-        },
-        {
-          "name": "Prof. M. Pattabiraman",
-          "role": "Advisor",
-          "linkedin": "https://www.linkedin.com/in/pattabiraman-murari/"
-        },
-        {
-          "name": "Dr. S. Pandian",
-          "role": "Advisor",
-          "linkedin": "https://www.linkedin.com/in/pandian-ps-51721962/"
-        },
-        {
-          "name": "Dr. Lalithambika",
-          "role": "Advisor",
-          "linkedin": ""
-        },
-        {
-          "name": "Prof. R. Dhamodharan",
-          "role": "Advisor",
-          "linkedin": "https://www.linkedin.com/in/dhamodharanraghavachari/"
-        },
-        {
-          "name": "Prof. Milind Brahme",
-          "role": "Advisor",
-          "linkedin": ""
+          "linkedin": "https://www.linkedin.com/in/v-vijayalakshmi-9bb419136/"
         },
         {
           "name": "Prof. Rama Shanker Verma",
           "role": "Advisor",
-          "linkedin": ""
-        },
-        {
-          "name": "Prof. Ramesh",
-          "role": "Advisor",
-          "linkedin": ""
+          "linkedin": "https://www.linkedin.com/in/rama-verma-ab327615/"
         },
         {
           "name": "Prof. M. Thenmozhi",
@@ -327,7 +289,7 @@
         {
           "name": "Prof. Joel George M",
           "role": "Advisor",
-          "linkedin": ""
+          "linkedin": "https://www.linkedin.com/in/joel-george-varghese-3233a3255/"
         },
         {
           "name": "Dr. Santhosh Kumar Sahu",
@@ -343,11 +305,6 @@
           "name": "Dr. Vimal Edachery",
           "role": "Advisor",
           "linkedin": "https://www.linkedin.com/in/dr-vimal-edachery-a15425aa/"
-        },
-        {
-          "name": "Dr. Ramesh Nayaka",
-          "role": "Advisor",
-          "linkedin": "https://www.linkedin.com/in/dr-ramesh-nayaka-aa17b347/"
         },
         {
           "name": "Prof. Bala Ramadurai",
@@ -387,7 +344,7 @@
         {
           "name": "Dr. V Sriram",
           "role": "Advisor",
-          "linkedin": ""
+          "linkedin": "https://www.linkedin.com/in/sriram-v-583b02376/"
         },
         {
           "name": "Prof. Boby George",
@@ -405,9 +362,159 @@
           "linkedin": "https://www.linkedin.com/in/velmurugan-r-iitm-0566ba1b9/"
         },
         {
-          "name": "Prof. Shanti Swarup K",
+          "name": "Prof. Manivannan",
           "role": "Advisor",
-          "linkedin": "https://www.linkedin.com/in/shanti-swarup-7b15b312/"
+          "linkedin": "https://www.linkedin.com/in/manivannan-muniyandi-5b2591224/"
+        },
+        {
+          "name": "Dr. Abhilash Somayajula",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/abhilash-somayajula-358b9118/"
+        },
+        {
+          "name": "Dr. Riby Abraham Boby",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/riby-abraham-boby-7970431a/"
+        },
+        {
+          "name": "Prof. Vijay Kumar",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/vijay-kumar-b8656116/"
+        },
+        {
+          "name": "Prof. L. Kannan",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/kannanlakshminarayan/"
+        },
+        {
+          "name": "Nitin M. Barve",
+          "role": "Advisor",
+          "linkedin": ""
+        },
+        {
+          "name": "Prof. Raj Jaswa",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/rjaswa/"
+        },
+        {
+          "name": "Dr. Aritra Pal",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/aritra-pal-27215054/"
+        },
+        {
+          "name": "Dr. Imon Chakraborty",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/imoncy/"
+        },
+        {
+          "name": "Prof. R. Jayaganthan",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/jayaganthan-r-984b5022/"
+        },
+        {
+          "name": "Dr. K. Narendran",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/k-narendran-96b882a7/"
+        },
+        {
+          "name": "Prof. Radhakrishna G. Pillai",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/radhakrishna-pillai-149400226/"
+        },
+        {
+          "name": "Dr. S. Srinivasan",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/srinivasan-s-33893558/"
+        },
+        {
+          "name": "Prof. Srikanth Vedantam",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/srikanth-vedantam-680ba24/"
+        },
+        {
+          "name": "Dr. Tushar Shinde",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/tushar-shinde-phd/"
+        },
+        {
+          "name": "Prof. Ajay Kumar Shukla",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/dr-ajay-kumar-shukla-3114252/"
+        },
+        {
+          "name": "Prof. Balaji Srinivasan",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/balaji-srinivasan-4b782224/"
+        },
+        {
+          "name": "Dr. Bhuvanesh Srinivasan",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/bhuvanesh-srinivasan-578a66164/"
+        },
+        {
+          "name": "Prof. Edamana Prasad",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/prasad-edamana-68a57a2a/"
+        },
+        {
+          "name": "Prof. G.L. Samuel",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/samuelgl/"
+        },
+        {
+          "name": "Prof. Mahesh Panchagnula",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/mahesh-panchagnula-6a89118"
+        },
+        {
+          "name": "Prof. Manu Santhanam",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/manu-santhanam-83569210/"
+        },
+        {
+          "name": "Prof. Ranjit Bauri",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/ranjit-bauri-91172b258/"
+        },
+        {
+          "name": "Prof. Richa Agrawal",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/prof-richa-agrawal-907386b/"
+        },
+        {
+          "name": "Prof. S.R. Chakraborty",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/satya-chakravarthy-51326241/"
+        },
+        {
+          "name": "Prof. Sanjay Kumar",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/sanjay-kumar-911b04102/"
+        },
+        {
+          "name": "Prof. Somashekhar S. Hiremath",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/somashekhar-hiremath-72581a294/"
+        },
+        {
+          "name": "Dr. Sridharakumar Narasimhan",
+          "role": "Advisor",
+          "linkedin": ""
+        },
+        {
+          "name": "Prof. Tiju Thomas",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/tiju-thomas-4826198/"
+        },
+        {
+          "name": "Prof. V.V. Raghavendra Sai",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/sai-v-v-r-04bb4116/"
+        },
+        {
+          "name": "Dr. Vivek Samu",
+          "role": "Advisor",
+          "linkedin": "https://www.linkedin.com/in/vivek-samu-a1a4784b/"
         }
       ]
     },
