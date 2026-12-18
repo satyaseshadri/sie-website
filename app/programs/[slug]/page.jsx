@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import programs from '../../../data/programs.json';
 import students from '../../../data/students.json';
 import { PageHero, Section } from '../../../components/Section';
+import SelectedCandidatesTable from '../../../components/SelectedCandidatesTable';
 
 export function generateStaticParams() {
   return programs.map((p) => ({ slug: p.slug }));
@@ -118,7 +119,20 @@ export default function ProgramPage({ params }) {
       </Section>
 
       {p.slug === 'ms' && (
-        <Section kicker="Scholars building companies" title="Ventures launched from this programme" lead="MS(E) scholars whose research has already become a venture — several with external funding.">
+        <>
+          <Section
+            id="jan-2027-results"
+            className="scroll-mt-28 border-t border-navy/10 bg-accent-pale/30"
+            kicker="January 2027 Cohort"
+            title="Selected for MS (Entrepreneurship) Jan 2027"
+            lead="Congratulations to the candidates selected for the MS (Entrepreneurship) programme for the January 2027 intake."
+          >
+            <div className="max-w-3xl">
+              <SelectedCandidatesTable />
+            </div>
+          </Section>
+
+          <Section kicker="Scholars building companies" title="Ventures launched from this programme" lead="MS(E) scholars whose research has already become a venture — several with external funding.">
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {students.filter((s) => s.startup).slice(0, 15).map((s) => (
               <div key={s.roll} className={`card py-4 ${s.funded ? 'border-accent/40 bg-accent-pale/40' : ''}`}>
@@ -138,6 +152,7 @@ export default function ProgramPage({ params }) {
           <Link href="/startups/#scholars" className="btn-ghost mt-8">Full MS(E) scholar directory</Link>
           
         </Section>
+        </>
       )}
 
     </>

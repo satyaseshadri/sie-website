@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { PageHero, Section } from '../../components/Section';
+import SelectedCandidatesTable from '../../components/SelectedCandidatesTable';
 
 export const metadata = {
   title: 'Open Calls',
@@ -29,14 +30,21 @@ export default function OpenCalls() {
             </p>
             <span className="btn-ghost mt-5">Visit the studio ↗</span>
           </a>
-        <div className="card">
-            <span className="tag bg-navy/10 text-navy">Closed</span>
+        <div id="ms-jan-2027-results" className="card scroll-mt-28 md:col-span-2">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="tag bg-emerald-500/15 text-emerald-700">Results announced</span>
+              <span className="tag bg-navy/10 text-navy">Closed</span>
+            </div>
             <h2 className="mt-3 font-display text-2xl font-bold text-navy">MS (Entrepreneurship) — January 2027 cohort</h2>
             <p className="mt-3 leading-relaxed text-ink/70">
-              Admissions for the January 2027 cohort are closed. Check back for the next cycle, and meet the
-              scholars currently building ventures in the programme.
+              The selection results for the January 2027 cohort of MS (Entrepreneurship) have been announced.
+              Congratulations to the following selected candidates:
             </p>
-            <Link href="/startups/#scholars" className="btn-ghost mt-5">Meet the MS(E) scholars</Link>
+            <SelectedCandidatesTable />
+            <div className="mt-5 flex flex-wrap gap-3">
+              <Link href="/programs/ms/" className="btn-ghost">Programme details</Link>
+              <Link href="/startups/#scholars" className="btn-ghost">Meet the MS(E) scholars</Link>
+            </div>
           </div>
         <div className="card ">
             {/* <span className="tag bg-emerald-500/15 text-emerald-700">Applications open · closes 28th September</span> */}

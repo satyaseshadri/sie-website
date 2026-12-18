@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import news from '../../data/news.json';
 import feed from '../../data/school-news-feed.json';
 import { PageHero, Section } from '../../components/Section';
@@ -13,6 +14,7 @@ const TAG_STYLES = {
   Milestone: 'bg-accent/15 text-accent-dark',
   Visit: 'bg-brand-red/10 text-brand-red',
   Achievement: 'bg-accent/15 text-accent-dark',
+  Announcement: 'bg-emerald-500/15 text-emerald-700',
 };
 
 export default function News() {
@@ -33,9 +35,15 @@ export default function News() {
               <h2 className="mt-3 font-display text-xl font-bold leading-snug text-navy">{n.title}</h2>
               <p className="mt-3 leading-relaxed text-ink/70">{n.summary}</p>
               {n.link && (
-                <a href={n.link} target="_blank" rel="noopener" className="mt-4 inline-block text-sm font-semibold text-accent hover:underline">
-                  Read the story ↗
-                </a>
+                n.link.startsWith('/') ? (
+                  <Link href={n.link} className="mt-4 inline-block text-sm font-semibold text-accent hover:underline">
+                    View announcement →
+                  </Link>
+                ) : (
+                  <a href={n.link} target="_blank" rel="noopener" className="mt-4 inline-block text-sm font-semibold text-accent hover:underline">
+                    Read the story ↗
+                  </a>
+                )
               )}
             </article>
           ))}

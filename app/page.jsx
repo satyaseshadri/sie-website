@@ -22,9 +22,17 @@ const STACK = [
 ];
 
 // Add new items at the top with badge: 'New'. Older ones use badge: 'Announcement'.
-const ANNOUNCEMENTS = [];
+const ANNOUNCEMENTS = [
+  {
+    badge: 'New',
+    text: 'Selected candidates announced for MS (Entrepreneurship) — January 2027 cohort',
+    href: '/open-calls/#ms-jan-2027-results',
+    cta: 'View selected list',
+  },
+];
 
 export default function Home() {
+  const marqueeItems = ANNOUNCEMENTS.length === 1 ? [...ANNOUNCEMENTS, ...ANNOUNCEMENTS] : ANNOUNCEMENTS;
   return (
     <>
       {ANNOUNCEMENTS.length > 0 && (
@@ -32,13 +40,19 @@ export default function Home() {
         <div className="marquee-track flex w-max">
           {[0, 1].map((copy) => (
             <div key={copy} aria-hidden={copy === 1} className="flex items-center gap-16 pr-16">
-              {ANNOUNCEMENTS.map((a) => (
-                <p key={a.text} className="flex items-center whitespace-nowrap text-sm font-medium text-white">
+              {marqueeItems.map((a, idx) => (
+                <p key={`${a.text}-${idx}`} className="flex items-center whitespace-nowrap text-sm font-medium text-white">
                   <span className="mr-2.5 rounded-full bg-accent px-2.5 py-0.5 text-xs font-bold uppercase tracking-wider text-white">{a.badge}</span>
                   {a.text}
-                  <a href={a.href} rel="noopener" target="_blank" className="ml-3 font-bold text-white underline decoration-accent decoration-2 underline-offset-4 hover:text-accent">
-                    Apply now ↗
-                  </a>
+                  {a.href.startsWith('/') ? (
+                    <Link href={a.href} className="ml-3 font-bold text-white underline decoration-accent decoration-2 underline-offset-4 hover:text-accent">
+                      {a.cta || 'View details'} →
+                    </Link>
+                  ) : (
+                    <a href={a.href} rel="noopener" target="_blank" className="ml-3 font-bold text-white underline decoration-accent decoration-2 underline-offset-4 hover:text-accent">
+                      {a.cta || 'Apply now ↗'}
+                    </a>
+                  )}
                 </p>
               ))}
             </div>
@@ -211,9 +225,15 @@ export default function Home() {
               <h3 className="mt-2 font-display text-lg font-bold leading-snug text-navy">{n.title}</h3>
               <p className="mt-3 text-sm leading-relaxed text-ink/70">{n.summary}</p>
               {n.link && (
-                <a href={n.link} target="_blank" rel="noopener" className="mt-4 inline-block text-sm font-semibold text-accent hover:underline">
-                  Read the story ↗
-                </a>
+                n.link.startsWith('/') ? (
+                  <Link href={n.link} className="mt-4 inline-block text-sm font-semibold text-accent hover:underline">
+                    View announcement →
+                  </Link>
+                ) : (
+                  <a href={n.link} target="_blank" rel="noopener" className="mt-4 inline-block text-sm font-semibold text-accent hover:underline">
+                    Read the story ↗
+                  </a>
+                )
               )}
             </article>
           ))}
