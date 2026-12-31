@@ -24,6 +24,7 @@ export default function Footer() {
             <li><Link className="hover:text-white" href="/news/">News</Link></li>
             <li><Link className="hover:text-white" href="/events/">Events</Link></li>
             <li><Link className="hover:text-white" href="/contact/">Contact</Link></li>
+            <li><a className="hover:text-white" href="https://online.fliphtml5.com/ambvh/qeex/#p=2" target="_blank" rel="noopener">SIE Brochure ↗</a></li>
           </ul>
         </div>
         <div>

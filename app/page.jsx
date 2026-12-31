@@ -36,7 +36,7 @@ export default function Home() {
   return (
     <>
       {ANNOUNCEMENTS.length > 0 && (
-      <div className="sticky top-20 z-40 overflow-hidden bg-navy py-3 sm:top-24">
+      <div className="overflow-hidden bg-navy py-3">
         <div className="marquee-track flex w-max">
           {[0, 1].map((copy) => (
             <div key={copy} aria-hidden={copy === 1} className="flex items-center gap-16 pr-16">
